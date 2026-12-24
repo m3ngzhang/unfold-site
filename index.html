@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unfold · Translate — Support & Overview</title>
+  <style>
+    :root {
+      --paper: #f6f5f1;
+      --card: #ffffff;
+      --ink: #16181d;
+      --ink2: #3d4148;
+      --ink3: #8a8e96;
+      --border: #e5e3db;
+      --red: #e3372e;
+      --orange: #f07d33;
+      --gold: #f5bc41;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Songti SC", "Noto Serif SC", Georgia, serif;
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .bars { display: inline-flex; gap: 3px; }
+    .bars i { display: block; height: 12px; width: 3px; border-radius: 1px; }
+    h1 {
+      font-size: 36px;
+      line-height: 1.2;
+      font-weight: 600;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 16px;
+      color: var(--ink2);
+      margin: 0 0 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(22, 24, 29, 0.05);
+    }
+    .stripe {
+      display: flex;
+      height: 4px;
+    }
+    .stripe span:nth-child(1) { flex: 2; background: var(--red); }
+    .stripe span:nth-child(2) { flex: 1.3; background: var(--orange); }
+    .stripe span:nth-child(3) { flex: 1; background: var(--gold); }
+    .stripe span:nth-child(4) { flex: 5; background: var(--ink); }
+    .card-body { padding: 22px 24px; }
+    h2 {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin: 0 0 12px;
+    }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: var(--ink); }
+    p { margin: 0 0 12px; color: var(--ink2); font-size: 15px; }
+    ul { margin: 0; padding-left: 20px; color: var(--ink2); font-size: 15px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--ink3);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">
+      <span class="bars">
+        <i style="background:var(--red)"></i>
+        <i style="background:var(--orange)"></i>
+        <i style="background:var(--gold)"></i>
+      </span>
+      UNFOLD · TRANSLATE // SUPPORT
+    </div>
+    <h1>Translation, as a way of learning.</h1>
+    <p class="lead">翻译即学习。一次输入，得到译文、语法、词义与文化背景的全部线索。<br />A clean, bring-your-own-key English learning translator for iPhone and iPad.</p>
+
+    <section class="card">
+      <div class="stripe"><span></span><span></span><span></span><span></span></div>
+      <div class="card-body">
+        <h2>FEATURES // 核心功能</h2>
+        <ul>
+          <li><strong>智能四类解析</strong>：自动识别单词、短语习语、句子与专有名词，输出结构化译文、例句、搭配、语感要点与背景知识。</li>
+          <li><strong>系统级划词翻译</strong>：支持设为 iOS 默认翻译应用，在 Safari、阅读器与任意 App 中选中英文即刻弹出学习卡片。</li>
+          <li><strong>按水平定制讲解</strong>：支持 CEFR A2 / B1 / C1 水平与极简 / 标准 / 详细三档讲解长度。</li>
+          <li><strong>自带密钥（BYOK）</strong>：支持 DeepSeek、OpenAI、Claude、Gemini、Kimi、通义千问、智谱 GLM 与 MiniMax，密钥仅加密存储于本机 iOS 钥匙串。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-body">
+        <h2>FAQ // 常见问题</h2>
+        <h3>1. 如何开始使用？ / How do I get started?</h3>
+        <p>打开 Unfold →「设置」，选择你常用的大模型引擎并填入你自己的 API Key 即可使用。所有请求直接从设备发送至所选服务商。</p>
+
+        <h3>2. 如何开启系统划词翻译？ / How to enable system-wide translation?</h3>
+        <p>在 iPhone / iPad 上打开「设置 → App → 默认 App → 翻译」，将默认翻译应用切换为 <strong>Unfold · Translate</strong>，随后在任意应用选中英文点击「翻译」即可唤起。</p>
+
+        <h3>3. 历史记录和 API Key 存储在哪里？</h3>
+        <p>全部存储在你的设备本地（API Key 存于 iOS 钥匙串，历史记录存于设备本地数据库），不会上传至开发者服务器。</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-body">
+        <h2>CONTACT // 联系与支持</h2>
+        <p>如果你在使用过程中遇到任何问题、崩溃或功能建议，请通过以下方式联系开发者：</p>
+        <p>Email: <a href="mailto:mz1896@nyu.edu">mz1896@nyu.edu</a></p>
+        <p>Privacy Policy / 隐私政策：<a href="./privacy.html">查看完整隐私政策</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Meng Zhang · Unfold</span>
+      <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>

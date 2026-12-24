@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Unfold · Translate</title>
+  <style>
+    :root {
+      --paper: #f6f5f1;
+      --card: #ffffff;
+      --ink: #16181d;
+      --ink2: #3d4148;
+      --ink3: #8a8e96;
+      --border: #e5e3db;
+      --red: #e3372e;
+      --orange: #f07d33;
+      --gold: #f5bc41;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Songti SC", "Noto Serif SC", Georgia, serif;
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 30px; margin: 0 0 8px; }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--ink3);
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(22, 24, 29, 0.05);
+    }
+    .stripe { display: flex; height: 4px; }
+    .stripe span:nth-child(1) { flex: 2; background: var(--red); }
+    .stripe span:nth-child(2) { flex: 1.3; background: var(--orange); }
+    .stripe span:nth-child(3) { flex: 1; background: var(--gold); }
+    .stripe span:nth-child(4) { flex: 5; background: var(--ink); }
+    .card-body { padding: 24px; }
+    h2 { font-size: 17px; margin: 20px 0 8px; color: var(--ink); }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--ink2); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">← Back to Support</a>
+    <div class="eyebrow">UNFOLD · TRANSLATE // PRIVACY POLICY</div>
+    <h1>隐私政策 · Privacy Policy</h1>
+    <div class="meta">Effective Date / 生效日期：2026-12-24</div>
+
+    <section class="card">
+      <div class="stripe"><span></span><span></span><span></span><span></span></div>
+      <div class="card-body">
+        <h2>一、隐私承诺（中文）</h2>
+        <p><strong>Unfold · Translate</strong>（以下简称「本应用」）由独立开发者 Meng Zhang 开发。我们高度重视你的隐私。本应用采用「本地优先、自带 API Key（BYOK）」设计，<strong>不运营任何开发者自建后端服务器，不要求注册账号，不收集个人身份信息，也不进行任何跨应用追踪或广告投放。</strong></p>
+
+        <h2>二、我们如何处理数据</h2>
+        <ul>
+          <li><strong>翻译文本内容</strong>：仅在你主动发起翻译或使用系统划词翻译时，你输入或选中的英文文本会从你的设备直接发送至你自行选择并配置的第三方大模型 API 服务商（如 DeepSeek、OpenAI、Anthropic、Google Gemini、Moonshot Kimi、阿里云通义千问、智谱 GLM 或 MiniMax），以获取翻译与讲解结果。开发者无法访问、存储或中转你的翻译内容。</li>
+          <li><strong>API Key 与凭据</strong>：你填写的 API Key 仅通过系统级加密存储于本机的 iOS 钥匙串（Keychain）中，并通过 App Group 与本应用的系统翻译扩展安全共享，绝不上传至开发者。</li>
+          <li><strong>历史记录与偏好设置</strong>：你的查询历史、收藏记录及英语水平、讲解长度等设置仅保存在设备本地（SwiftData 与 App Group UserDefaults）。你可随时在应用内删除单条或全部历史记录，或在「设置」中删除已保存的 API Key。</li>
+          <li><strong>剪贴板访问</strong>：仅在你主动触发「翻译剪贴板」控制中心小组件或快捷指令时读取当前剪贴板文本，不会在后台静默读取剪贴板。</li>
+        </ul>
+
+        <h2>三、第三方服务</h2>
+        <p>当你使用你配置的第三方 AI 模型服务时，请求数据的处理适用对应服务商的隐私政策与服务条款。请确保你已阅读并了解所选服务商的隐私说明。</p>
+
+        <h2>四、儿童隐私与政策更新</h2>
+        <p>本应用不针对 13 岁以下儿童收集任何个人信息。如本隐私政策发生变更，我们将在本页面公布更新版本并修订生效日期。</p>
+
+        <h2>五、联系我们</h2>
+        <p>如对本隐私政策有任何疑问，请发送邮件至：<a href="mailto:mz1896@nyu.edu">mz1896@nyu.edu</a></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-body">
+        <h2>Privacy Policy (English)</h2>
+        <p><strong>Unfold · Translate</strong> is a local-first, bring-your-own-key (BYOK) English learning translator developed by Meng Zhang. We do not operate a backend server, do not require account creation, do not track you across apps or websites, and do not collect personal data.</p>
+        <ul>
+          <li><strong>Text Submitted for Translation</strong>: When you initiate a translation (in the app, via the iOS system Translate extension, or via Control Center / Shortcuts), your selected text is sent directly from your device to the third-party AI provider you configured (such as DeepSeek, OpenAI, Anthropic, Google Gemini, Kimi, Qwen, GLM, or MiniMax). The developer never sees, logs, or stores your text.</li>
+          <li><strong>API Keys</strong>: Your API keys are stored exclusively on your device in the encrypted iOS Keychain and shared solely with Unfold's own extensions via your App Group.</li>
+          <li><strong>Local History &amp; Preferences</strong>: Translation history, favorites, and learning preferences are stored locally on your device. You may delete any history entry or API key at any time inside the app.</li>
+          <li><strong>Clipboard</strong>: Clipboard content is read only when you explicitly invoke the Translate Clipboard control or shortcut.</li>
+        </ul>
+        <p><strong>Contact</strong>: For privacy inquiries, email <a href="mailto:mz1896@nyu.edu">mz1896@nyu.edu</a>.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
